@@ -92,6 +92,8 @@ Discuss the reasons for any difference.
 # ----------------------------------------------------------------------
 ## 5. Output
 # ----------------------------------------------------------------------
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/ecb6ead6-3c82-443e-b99d-3fccedb805dc" />
+
 
 
 ## 6. Conclusion
