@@ -1,5 +1,5 @@
 ## Experiment 2: Socket and Spigot Joint
-1. Aim
+## 1. Aim
 To study the construction and function of a socket and spigot cotter joint from its assembly drawing.
 To identify the parts, their materials, and their main dimensions from the parts list.
 To calculate the design load of the joint by checking each failure mode (tension of spigot and socket at the slot, shear of spigot and socket ends, and crushing of spigot and socket).
